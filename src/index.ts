@@ -93,10 +93,9 @@ async function main() {
     .withSystemPrompt(SYSTEM_PROMPT)
     .registerService(stripeService)
     .build();
-  sessionData.Port = 50052;
 
   // connect to Daemo Engine
-  const gatewayUrl = process.env.DAEMO_GATEWAY_URL || 'localhost:50052';
+  const gatewayUrl = process.env.DAEMO_GATEWAY_URL || 'https://engine.daemo.ai:50052';
   console.log(`[Daemo] Starting hosted connection to ${gatewayUrl}...`);
 
   const connection = new DaemoHostedConnection(
