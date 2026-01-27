@@ -58,7 +58,7 @@ After seeding, create 2 disputes:
 "Compare week 3 to week 2"
 "Show me all transactions for Technology Inc"
 "Show me any failed payments"
-"Why did Technology Inc pay twice?"
+"Issue a refund"
 ```
 
 ## Functions
